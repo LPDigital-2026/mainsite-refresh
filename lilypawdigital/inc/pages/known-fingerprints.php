@@ -131,39 +131,53 @@ return array(
 		'fa08069ae6862f0868eebddc079558f7',
 		'cf649d17b0c05cde6dd87a054c1832fa',
 		'7ecaf506e848996d0f6705da758229f8',
+		'1f87c26cd2635bc974062a18c6c2c9de',
 	),
 	'areas-we-cover' => array(
 		'9af4c96a5022e6f9e659d9f80e86a68e',
 		'e44113ae3e6b485b432188d3ec046336',
 	),
+	'discord' => array(
+		'ae7217597cec044d3cfe41add42474dc',
+	),
 	'wordpress-hosting' => array(
 		'562e64720d54b060ca6dca2dedb0ae45',
+		'ebe31dde20a34b14f4198bcf7a5321d9',
 	),
 	'woocommerce-hosting' => array(
 		'597c8c585a2633a0954d49c13a2238b8',
+		'25d364db0e668ef2a53ecbc1a2e88b5a',
 	),
 	'joomla-hosting' => array(
 		'9c47f4c14d66e462de411adca4377b77',
+		'cfba47aaa27280895aea3bb9f5c70479',
 	),
 	'drupal-hosting' => array(
 		'41520685242e9a4b71eb5a4188a1cf38',
+		'55d184d703fcbbfe1067865faf7ba84e',
 	),
 	'prestashop-hosting' => array(
 		'50e0747bd79c0c26b9c20ab2190f5464',
+		'9d75f237524322739a9bd5e04ac6a295',
 	),
 	'opencart-hosting' => array(
 		'd65ae4832a381f291d17a27c3deeb604',
+		'356edfcfe1c95688f875e32073bd4c13',
 	),
 	'moodle-hosting' => array(
 		'159084f3a40250ed73ea5d14079e2c0f',
+		'85cbe196192205744d9935a1b0d484df',
 	),
 	'phpbb-hosting' => array(
 		'1ad286735bcbbbeb7b9c2bcaa369691f',
+		'a5844d4cb2bc5cf70103e48a1f254c86',
 	),
 	'mediawiki-hosting' => array(
 		'd8852f12d7830b418398b635f2bc0841',
+		'3f9898363784a2c98122bb0c4b3b97a5',
 	),
 	'matomo-hosting' => array(
 		'137c8adecd52b5070d73c54e15cb0ec8',
+		'dc7e7e3c280fb9e38c78a6ff0d93d0d5',
 	),
 );

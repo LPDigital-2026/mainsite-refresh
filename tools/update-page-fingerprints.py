@@ -11,7 +11,7 @@ lpd_setup_fingerprint() in lilypawdigital/inc/page-setup.php.
 import collections, glob, hashlib, html, re, subprocess
 
 SLUGS = {'home': 'home', 'webdesign': 'web-design', 'blog': 'blog', 'colocation': 'colocation', 'about': 'about-us',
-         'work': 'our-work', 'contact': 'contact-us', 'getstarted': 'get-started', 'websitemaintenance': 'website-maintenance', 'domainsanddns': 'domains-and-dns', 'businessemail': 'business-email', 'websitesecurity': 'website-security', 'microsoft365': 'microsoft-365', 'hostedpbx': 'hosted-pbx', 'webhosting': 'web-hosting', 'areas': 'areas-we-cover', 'wordpresshosting': 'wordpress-hosting', 'woocommercehosting': 'woocommerce-hosting', 'joomlahosting': 'joomla-hosting', 'drupalhosting': 'drupal-hosting', 'prestashophosting': 'prestashop-hosting', 'opencarthosting': 'opencart-hosting', 'moodlehosting': 'moodle-hosting', 'phpbbhosting': 'phpbb-hosting', 'mediawikihosting': 'mediawiki-hosting', 'matomohosting': 'matomo-hosting'}
+         'work': 'our-work', 'contact': 'contact-us', 'getstarted': 'get-started', 'websitemaintenance': 'website-maintenance', 'domainsanddns': 'domains-and-dns', 'businessemail': 'business-email', 'websitesecurity': 'website-security', 'microsoft365': 'microsoft-365', 'hostedpbx': 'hosted-pbx', 'webhosting': 'web-hosting', 'areas': 'areas-we-cover', 'discord': 'discord', 'wordpresshosting': 'wordpress-hosting', 'woocommercehosting': 'woocommerce-hosting', 'joomlahosting': 'joomla-hosting', 'drupalhosting': 'drupal-hosting', 'prestashophosting': 'prestashop-hosting', 'opencarthosting': 'opencart-hosting', 'moodlehosting': 'moodle-hosting', 'phpbbhosting': 'phpbb-hosting', 'mediawikihosting': 'mediawiki-hosting', 'matomohosting': 'matomo-hosting'}
 
 
 def fingerprint(content):
@@ -23,6 +23,16 @@ def fingerprint(content):
 
 
 known = collections.defaultdict(list)
+
+# Never drop a fingerprint already shipped: a shallow clone does not have the
+# whole history, and losing an old fingerprint would stop the theme updating a
+# page pasted from that version. Start from the current file and only add.
+try:
+    current = open('lilypawdigital/inc/pages/known-fingerprints.php').read()
+    for slug, body in re.findall(r"'([a-z0-9-]+)' => array\((.*?)\),", current, re.S):
+        known[slug].extend(re.findall(r"'([0-9a-f]{32})'", body))
+except FileNotFoundError:
+    pass
 
 
 def add(slug, content):

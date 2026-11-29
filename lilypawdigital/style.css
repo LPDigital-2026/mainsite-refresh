@@ -4,7 +4,7 @@ Theme URI: https://lilypawdigital.xyz
 Author: Lily Paw Digital
 Author URI: https://lilypawdigital.xyz
 Description: Theme for Lily Paw Digital - North East web design, hosting and colocation. Navy and paper, set large, with the paw pink used sparingly.
-Version: 4.53
+Version: 4.54
 Requires at least: 6.0
 Tested up to: 6.6
 Requires PHP: 7.4
@@ -562,6 +562,10 @@ button[type="submit"], input[type="submit"] { background: var(--pink); border-co
 .lpd-service-pbx { --icon: url('assets/icons/phone.svg'); }
 .lpd-service-hosting { --icon: url('assets/icons/capacity.svg'); }
 .lpd-service-areas { --icon: url('assets/icons/location.svg'); }
+
+/* Discord page: Discord's live widget, full column width on phones. */
+.lpd-discord-caption { margin: 0 0 var(--gap) !important; color: var(--fg-dim); }
+.lpd-discord-widget iframe { display: block; width: 100%; max-width: 100%; height: 500px; border: 0; border-radius: var(--radius); background: var(--panel); }
 .lpd-service-security { --icon: url('assets/icons/security.svg'); }
 .lpd-service-email { --icon: url('assets/icons/email.svg'); }
 .lpd-service-dns { --icon: url('assets/icons/usecase-web.svg'); }
@@ -1223,7 +1227,7 @@ body:has(.lpd-bands > .lpd-process:first-child) .page-hero .container::after { d
 .lpd-bands .lpd-prose > p { color: var(--fg-dim); font-size: 1.06rem; line-height: 1.7; margin: 0 0 18px; max-width: 56ch; }
 .lpd-bands .lpd-prose > p:last-child { margin-bottom: 0; }
 .lpd-bands .lpd-prose > h2 { font-size: clamp(1.8rem, 3.4vw, 2.75rem); letter-spacing: -0.045em; line-height: 1.04; margin: 0 0 18px; }
-.lpd-bands .lpd-prose > p.lpd-lead + h2 { margin-top: clamp(28px, 4vw, 48px); }
+.lpd-bands .lpd-prose > p + h2 { margin-top: clamp(28px, 4vw, 48px); }
 .lpd-bands .lpd-prose > h3 { font-size: 1.35rem; margin: 0 0 12px; }
 .lpd-bands .lpd-prose > .wp-block-buttons { margin-top: 28px; }
 

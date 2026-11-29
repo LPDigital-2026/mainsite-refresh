@@ -18,6 +18,8 @@ function get_post($p=null){ return is_object($p) ? $p : $GLOBALS['post']; } func
 function is_page($slug=null){ $c=$GLOBALS['ctx']['page']??false; return $slug===null ? (bool)$c : $c===$slug; } function get_queried_object_id(){ return 42; }
 require $argv[1].'/inc/areas.php';
 require $argv[1].'/inc/blog.php';
+if(!function_exists('esc_url')){ function esc_url($u){ return $u; } } if(!function_exists('esc_attr__')){ function esc_attr__($s){ return htmlspecialchars($s); } }
+require $argv[1].'/inc/discord.php';
 ok(lpd_reading_time()===3, 'reading time: 660 words is 3 minutes (shortcodes ignored)');
 ob_start(); lpd_structured_data(); $out=ob_get_clean();
 preg_match_all('#<script type="application/ld\+json">(.*?)</script>#s',$out,$m);
@@ -59,5 +61,8 @@ ok(!$unlinked, 'the Web Hosting page links to every app page'.($unlinked?': not 
 $max=0; $pair=''; $keys=array_keys($words);
 for($i=0;$i<count($keys);$i++) for($j=$i+1;$j<count($keys);$j++){ $a=$words[$keys[$i]]; $b=$words[$keys[$j]]; $sim=count(array_intersect($a,$b))/count(array_unique(array_merge($a,$b))); if($sim>$max){$max=$sim;$pair=$keys[$i].' / '.$keys[$j];} }
 ok($max<0.6, sprintf('app pages are genuinely different (most alike: %s, %d%% shared vocabulary)', $pair, $max*100));
+$w=lpd_discord_widget_shortcode();
+ok(strpos($w,'<iframe src="https://discord.com/widget?id=1571550664390348942&theme=dark"')!==false && strpos($w,'title="')!==false && strpos($w,'sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"')!==false && strpos($w,'loading="lazy"')!==false, 'the Discord widget prints with its server, a title for screen readers and the sandbox');
+ok(strpos(file_get_contents($argv[1].'/inc/pages/discord.html'),'[lpd_discord_widget]')!==false && strpos(file_get_contents($argv[1].'/inc/pages/discord.html'),LPD_DISCORD_INVITE)!==false, 'the Discord page shows the widget and links to the invite');
 define('WPSEO_VERSION','1'); ob_start(); lpd_structured_data(); ok(ob_get_clean()==='', 'nothing printed when an SEO plugin is active');
 echo $fail ? "\n$fail FAILED\n" : "\nALL PASSED\n"; exit($fail?1:0);

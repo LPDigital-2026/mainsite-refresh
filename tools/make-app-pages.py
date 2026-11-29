@@ -120,7 +120,8 @@ APPS = [
 
 def plan_line(name, use):
     pl = PLANS[name]
-    return f'<strong>{name}, {pl["price"]} a month:</strong> {use}.'
+    label = f'<a href="{pl["href"]}">{name}</a>' if pl.get('href') else name
+    return f'<strong>{label}, {pl["price"]} a month:</strong> {use}.'
 
 
 def page(a):

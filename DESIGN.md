@@ -431,6 +431,15 @@ Rules:
   genuinely different: `test-blog.php` fails if two share 60% or more of their
   vocabulary (Google treats near-identical pages as doorway pages). Only add apps
   that suit 2 cores / 2GB shared hosting (not Magento).
+- **Discord** (/discord/): welcome, rules, Join button and Discord's live widget,
+  printed by `[lpd_discord_widget]` from `inc/discord.php` (server id and invite
+  live there). Never paste the widget iframe into page content: WordPress can
+  strip iframes on save. The widget only shows if it is switched on in Discord
+  (Server Settings > Widget). The footer's Discord link goes to this page.
+- **Fingerprints never shrink.** `tools/update-page-fingerprints.py` starts from
+  the existing `known-fingerprints.php` and only adds, because a shallow clone
+  does not have the whole history; dropping an old fingerprint would stop the
+  theme updating a page pasted from that version.
 - **Areas We Cover** (/areas-we-cover/) is the one local page: the counties
   and towns of the North East, from `lpd_service_areas()` in
   `inc/areas.php`. `tools/make-areas-page.py` writes the page from that
@@ -483,7 +492,8 @@ Rules:
 - Web Hosting (owner, from their own plans): Singapura £5.99 (6 sites, 10GB SSD, 10 MySQL databases,
   40GB bandwidth, 10 email addresses); Siamese £7.99 (9 sites, 15GB, 20 databases, 60GB, 25 email addresses);
   Maine Coon £9.99 (unlimited sites, 20GB, unlimited databases and bandwidth, 40 email addresses); per month.
-  "Order Now" goes to Get Started until the owner supplies order links.
+  "Order Now" goes to each plan's order page in the client area (my.lilypaw.digital/order?product=10, 11, 12;
+  set by `href` on each plan in `tools/make-service-pages.py`).
   Every plan: cPanel, Imunify360 (owner), LiteSpeed, CloudLinux, free SSL, daily offsite backups
   (JetBackup), Softaculous, PHP/Node.js/Python, free SSH, free migration (from the upstream
   provider's page the owner pointed to; facts only, written in our own words). Email limits are the

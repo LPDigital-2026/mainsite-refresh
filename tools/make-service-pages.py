@@ -16,11 +16,11 @@ SERVICES = [
          plans_subprice='Per month',
          plan_button=('Order Now', '/get-started/'),
          plans=[
-             dict(name='Singapura', desc='A great start for a handful of small sites.', price='£5.99',
+             dict(name='Singapura', desc='A great start for a handful of small sites.', price='£5.99', href='https://my.lilypaw.digital/order?product=10',
                   features=['6 hosted websites', '2 CPU cores and 2GB RAM', '10GB SSD storage', '10 MySQL databases', '40GB bandwidth', '10 email addresses', 'cPanel with Imunify360', 'Free SSL and daily backups']),
-             dict(name='Siamese', desc='More room for growing sites and databases.', price='£7.99',
+             dict(name='Siamese', desc='More room for growing sites and databases.', price='£7.99', href='https://my.lilypaw.digital/order?product=11',
                   features=['9 hosted websites', '2 CPU cores and 2GB RAM', '15GB SSD storage', '20 MySQL databases', '60GB bandwidth', '25 email addresses', 'cPanel with Imunify360', 'Free SSL and daily backups']),
-             dict(name='Maine Coon', desc='Unlimited websites, databases and bandwidth.', price='£9.99',
+             dict(name='Maine Coon', desc='Unlimited websites, databases and bandwidth.', price='£9.99', href='https://my.lilypaw.digital/order?product=12',
                   features=['Unlimited hosted websites', '2 CPU cores and 2GB RAM', '20GB SSD storage', 'Unlimited MySQL databases', 'Unlimited bandwidth', '40 email addresses', 'cPanel with Imunify360', 'Free SSL and daily backups']),
          ],
          plans_note='Not sure which plan you need? <a href="/contact-us/">Get in touch</a> and we will tell you honestly.',
@@ -164,7 +164,7 @@ def page(s):
             inner += p(plan['name'], 'lpd-pricing-name') + '\n' + p(plan['desc'], 'lpd-pricing-desc') + '\n'
             inner += p(plan['price'], 'lpd-pricing-price') + '\n' + p(s.get('plans_subprice', 'Per user, per month'), 'lpd-pricing-subprice') + '\n'
             inner += '\n'.join(p(f, 'lpd-pricing-feature') for f in plan['features'])
-            inner += '\n<!-- wp:buttons -->\n<div class="wp-block-buttons">\n' + button('lpd-btn-primary' if plan.get('featured') else 'lpd-btn-secondary', s.get('plan_button', ('Get Started', '/contact-us/'))[1], s.get('plan_button', ('Get Started', '/contact-us/'))[0]) + '\n</div>\n<!-- /wp:buttons -->'
+            inner += '\n<!-- wp:buttons -->\n<div class="wp-block-buttons">\n' + button('lpd-btn-primary' if plan.get('featured') else 'lpd-btn-secondary', plan.get('href', s.get('plan_button', ('Get Started', '/contact-us/'))[1]), s.get('plan_button', ('Get Started', '/contact-us/'))[0]) + '\n</div>\n<!-- /wp:buttons -->'
             cls = 'lpd-pricing-card lpd-featured' if plan.get('featured') else 'lpd-pricing-card'
             cards.append(column(group(cls, inner)))
         heading = group('lpd-section-heading lpd-left', h(2, s['plans_title']) + '\n' + p(s['plans_intro']))
