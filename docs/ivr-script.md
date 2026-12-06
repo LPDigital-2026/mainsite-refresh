@@ -98,8 +98,8 @@ Play one of the "waiting" messages roughly every 30 to 45 seconds, with a
 service message in between. Shuffle them so regular callers don't hear the
 same one twice in a row.
 
-Every fact below comes from the website. **Messages marked (£) quote a
-price: update or remove them if your prices change.**
+Every fact below comes from the website. None of them mention prices, so
+they won't go out of date if your prices change.
 
 ### Waiting messages
 
@@ -144,8 +144,7 @@ price: update or remove them if your prices change.**
 
 ### Web hosting
 
-> (£) Lily Paw Digital web hosting starts from just £5.99 a month, running
-> on UK-based hardware, with cPanel, free SSL certificates and daily
+> Lily Paw Digital web hosting runs on UK-based hardware, with cPanel, free SSL certificates and daily
 > backups included as standard.
 
 > Running WordPress? Our hosting uses LiteSpeed servers with LSCache for
@@ -172,8 +171,7 @@ price: update or remove them if your prices change.**
 > Digital will set up your mailboxes, move your existing email across, and
 > make sure your messages land in the inbox, not the spam folder.
 
-> (£) Lily Paw Digital is your local partner for Microsoft 365, with plans
-> from £7.49 per user per month. We'll get your email, files and Teams set
+> Lily Paw Digital is your local partner for Microsoft 365. We'll get your email, files and Teams set
 > up properly, with a local team to call whenever you need help.
 
 > Never let a domain name expire by accident. Our domain and DNS
@@ -182,8 +180,8 @@ price: update or remove them if your prices change.**
 
 ### Hosted phone systems
 
-> (£) Take your business phone number wherever you go. Lily Paw Digital
-> hosted PBX starts from £16.99 a month, with your choice of FreePBX,
+> Take your business phone number wherever you go. Lily Paw Digital
+> hosted PBX gives you your choice of FreePBX,
 > FusionPBX and more, daily backups and DDoS protection included.
 
 > Still relying on an old phone system on the office wall? Ask our team
