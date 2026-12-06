@@ -92,22 +92,120 @@ main line.)*
 
 ---
 
-## 5. On hold (rotate these every 30 to 45 seconds)
+## 5. On hold
+
+Play one of the "waiting" messages roughly every 30 to 45 seconds, with a
+service message in between. Shuffle them so regular callers don't hear the
+same one twice in a row.
+
+Every fact below comes from the website. **Messages marked (£) quote a
+price: update or remove them if your prices change.**
+
+### Waiting messages
 
 > Thank you for holding. Your call is important to us, and a member of our
 > team will be with you shortly.
 
-> Did you know? Lily Paw Digital hosts every website on UK-based hardware,
-> with enterprise-grade security as standard.
+> Thank you for your patience. All of our team are currently assisting
+> other customers. Please stay on the line and your call will be answered
+> as soon as possible.
 
-> Looking to move your business phones to the cloud? Ask our team about
-> hosted PBX, with your choice of platform, daily backups and DDoS
-> protection included.
+> Thank you for continuing to hold. We appreciate your patience, and we'll
+> be with you very shortly.
 
-> Need somewhere secure for your servers? Our Newcastle data centre offers
-> colocation with power, cooling and connectivity included.
+> Thanks for holding. If your query isn't urgent, you can also send us a
+> message at lilypaw.digital, and a member of our team will get back to you.
 
-> You can also reach us online at lilypaw.digital.
+### Who we are
+
+> At Lily Paw Digital, every client gets a real person who knows their
+> project. No call centres, no ticket queues: just one dedicated team
+> looking after your technology from end to end.
+
+> Lily Paw Digital provides web design, hosting, business email,
+> Microsoft 365, domain management, website security, hosted phone systems
+> and colocation, all from one local team.
+
+> Based in the North East of England, Lily Paw Digital supports businesses
+> from the Scottish border to the Tees, and right across the UK.
+
+> At Lily Paw Digital, we believe in fair, transparent pricing. No hidden
+> fees, no surprise charges, and no contracts designed to catch you out.
+
+### Web design
+
+> Thinking about a new website? Lily Paw Digital will design and build it
+> for you from scratch, and you can try it free for 30 days before you pay
+> a thing. Ask a member of our team for details.
+
+> Every website we build is fully responsive, so it looks sharp on phones,
+> tablets and desktops, and comes with ongoing support from the team who
+> built it.
+
+### Web hosting
+
+> (£) Lily Paw Digital web hosting starts from just £5.99 a month, running
+> on UK-based hardware, with cPanel, free SSL certificates and daily
+> backups included as standard.
+
+> Running WordPress? Our hosting uses LiteSpeed servers with LSCache for
+> outstanding speed, and Imunify360 security to protect your site around
+> the clock. And we'll move your site across from your current host free
+> of charge.
+
+> We also offer specialist hosting for WooCommerce, Joomla, Drupal,
+> Moodle, PrestaShop and more. Ask our team which is right for you.
+
+### Website maintenance and security
+
+> Too busy to keep your website up to date? Our website maintenance
+> service takes care of plugin and theme updates, security checks and
+> backup monitoring, so you can focus on running your business.
+
+> Is your website secure? Lily Paw Digital offers website security
+> monitoring, including malware scan monitoring, SSL checks and login
+> protection, with clear recommendations in plain English.
+
+### Email, Microsoft 365 and domains
+
+> Make a professional impression with email on your own domain. Lily Paw
+> Digital will set up your mailboxes, move your existing email across, and
+> make sure your messages land in the inbox, not the spam folder.
+
+> (£) Lily Paw Digital is your local partner for Microsoft 365, with plans
+> from £7.49 per user per month. We'll get your email, files and Teams set
+> up properly, with a local team to call whenever you need help.
+
+> Never let a domain name expire by accident. Our domain and DNS
+> management service monitors your renewals and certificates, and
+> configures the records your email needs to be trusted.
+
+### Hosted phone systems
+
+> (£) Take your business phone number wherever you go. Lily Paw Digital
+> hosted PBX starts from £16.99 a month, with your choice of FreePBX,
+> FusionPBX and more, daily backups and DDoS protection included.
+
+> Still relying on an old phone system on the office wall? Ask our team
+> how a cloud-hosted phone system could give your business more
+> flexibility for less.
+
+### Colocation
+
+> Need a secure home for your servers? Lily Paw Digital colocation places
+> your hardware in Reliance House, a professional data centre minutes
+> from Newcastle city centre, with resilient power, cooling and fast
+> connectivity included.
+
+> Whether it's your own servers, a private cloud, network equipment or an
+> off-site backup, our Newcastle data centre gives you full control of
+> your hardware without the cost of running your own server room.
+
+### Community
+
+> Join the Lily Paw Digital community on Discord. It's a friendly place to
+> ask questions, get help and chat about websites, hosting and servers.
+> Find the link at lilypaw.digital.
 
 ---
 
