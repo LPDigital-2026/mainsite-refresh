@@ -13,7 +13,7 @@ each option so callers can keep up.
 
 ## 1. Welcome (plays to every caller during opening hours)
 
-> Thank you for calling Lily Paw Digital, a leading provider of web,
+> Thank you for calling Lily Paw Digital, a leading and trusted provider of web,
 > hosting, cybersecurity and communications solutions for businesses
 > across the UK.
 >
