@@ -93,6 +93,12 @@ they won't go out of date if your prices change.
 > Thanks for holding. If your query isn't urgent, you can also send us a
 > message at lilypaw.digital, and a member of our team will get back to you.
 
+> Thank you for holding. Please stay on the line; you're in the queue and
+> a member of our team will be with you as soon as they're free.
+
+> Thanks for waiting. We're working through calls as quickly as we can,
+> and we'll be with you in just a moment.
+
 ### Who we are
 
 > At Lily Paw Digital, every client gets a real person who knows their
@@ -109,6 +115,16 @@ they won't go out of date if your prices change.
 > At Lily Paw Digital, we believe in fair, transparent pricing. No hidden
 > fees, no surprise charges, and no contracts designed to catch you out.
 
+> At Lily Paw Digital, we don't move on until the job is done properly,
+> and until you're happy with it too.
+
+> Lily Paw Digital doesn't disappear after launch. Got a question or need a
+> change made? Just get in touch, and the team that knows your setup will
+> take care of it.
+
+> Whether you've got a clear vision or no idea where to start, Lily Paw
+> Digital will work with you to find the right solution for your business.
+
 ### Web design
 
 > Thinking about a new website? Lily Paw Digital will design and build it
@@ -118,6 +134,13 @@ they won't go out of date if your prices change.
 > Every website we build is fully responsive, so it looks sharp on phones,
 > tablets and desktops, and comes with ongoing support from the team who
 > built it.
+
+> With Lily Paw Digital, you see your new website working on a demo address
+> before you pay anything. No risk, and no surprises.
+
+> Lily Paw Digital has built websites for organisations including Ryton
+> Singers and Ryton Cricket Club, with five-star feedback from our clients.
+> See our work at lilypaw.digital.
 
 ### Web hosting
 
@@ -131,6 +154,23 @@ they won't go out of date if your prices change.
 
 > We also offer specialist hosting for WooCommerce, Joomla, Drupal,
 > Moodle, PrestaShop and more. Ask our team which is right for you.
+
+> Every Lily Paw Digital hosting plan includes business email addresses on
+> your own domain, free SSL certificates and daily off-site backups as
+> standard. No upsells for the basics.
+
+> Selling online? Our WooCommerce hosting keeps your product pages fast and
+> your checkout secure, with daily backups to protect your orders.
+
+> Running online courses or training? Lily Paw Digital offers Moodle
+> hosting on UK servers, with your learner data backed up every day.
+
+> Want website analytics without handing your visitor data to an
+> advertising company? Ask us about Matomo hosting, keeping your
+> statistics on your own UK hosting.
+
+> Already have a website elsewhere? Lily Paw Digital will move it across
+> for you free of charge, including your files, databases and email.
 
 ### Website maintenance and security
 
@@ -175,6 +215,31 @@ they won't go out of date if your prices change.
 > Whether it's your own servers, a private cloud, network equipment or an
 > off-site backup, our Newcastle data centre gives you full control of
 > your hardware without the cost of running your own server room.
+
+> Lily Paw Digital colocation includes DDoS protection, dual power feeds
+> and remote hands, so if you can't get to the data centre, our team can
+> help with your equipment on your behalf.
+
+### Quick tips while you wait
+
+> Here's a quick security tip from Lily Paw Digital: use a different
+> password for every account, and turn on two-step verification wherever
+> you can. It's one of the simplest ways to protect your business.
+
+> A tip from our team: check when your domain name is due for renewal. An
+> expired domain can take your website and email offline without warning.
+
+> Did you know that a slow website can cost you customers? Large images
+> are one of the most common causes. Ask our team for a free, honest
+> opinion on your site.
+
+> Be wary of unexpected emails asking you to log in or make a payment.
+> Phishing is one of the most common attacks on UK businesses, and it only
+> takes one click.
+
+> A quick reminder from Lily Paw Digital: make sure your website is backed
+> up regularly, and that those backups are stored somewhere other than
+> your website itself.
 
 ### Community
 
