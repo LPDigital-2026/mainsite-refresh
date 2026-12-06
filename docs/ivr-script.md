@@ -55,35 +55,12 @@ each option so callers can keep up.
 | * | Repeat the menu | Main menu |
 | No key pressed | Anyone | **[main line]** after about 5 seconds |
 
----
-
-## 3. Messages after a key is pressed
-
-**Option 1: solutions team**
-> Thank you. Connecting you to our solutions team, who will work with you
-> to understand your requirements and recommend the right solution for
-> your business.
-
-**Option 2: technical support**
-> Thank you. Connecting you to technical support. To help us resolve your
-> query quickly, please have your domain name or account reference ready.
-
-**Option 3: colocation and data centre**
-> Thank you. Connecting you to our data centre team. Our Newcastle
-> facility provides secure, resilient hosting for business-critical
-> infrastructure.
-
-**Option 4: hosted telephony**
-> Thank you. Connecting you to our communications team, specialists in
-> cloud-hosted phone systems for modern, flexible businesses.
-
-**Option 5: accounts**
-> Thank you. Connecting you to accounts. Please have your invoice number
-> or account reference ready.
+Calls go straight through as soon as a key is pressed, with no extra
+message.
 
 ---
 
-## 4. If the caller presses a key that isn't on the menu
+## 3. If the caller presses a key that isn't on the menu
 
 > Sorry, that selection was not recognised.
 
@@ -92,7 +69,7 @@ main line.)*
 
 ---
 
-## 5. On hold
+## 4. On hold
 
 Play one of the "waiting" messages roughly every 30 to 45 seconds, with a
 service message in between. Shuffle them so regular callers don't hear the
@@ -207,7 +184,7 @@ they won't go out of date if your prices change.
 
 ---
 
-## 6. Nobody available (during opening hours)
+## 5. Nobody available (during opening hours)
 
 > Thank you for calling Lily Paw Digital. All of our team are currently
 > assisting other customers. Please leave your name, company, contact
@@ -216,7 +193,7 @@ they won't go out of date if your prices change.
 
 ---
 
-## 7. Closed (outside opening hours)
+## 6. Closed (outside opening hours)
 
 > Thank you for calling Lily Paw Digital. Our offices are currently
 > closed. Our opening hours are **[Monday to Friday, 9am to 5pm]**.
@@ -232,7 +209,7 @@ they won't go out of date if your prices change.
 
 ---
 
-## 8. Bank holidays and closures
+## 7. Bank holidays and closures
 
 > Thank you for calling Lily Paw Digital. Our offices are closed for
 > **[the bank holiday / the Christmas period]** and will reopen on
