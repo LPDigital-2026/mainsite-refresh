@@ -139,7 +139,7 @@ they won't go out of date if your prices change.
 > before you pay anything. No risk, and no surprises.
 
 > Lily Paw Digital has built websites for organisations including Ryton
-> Singers and Ryton Cricket Club, with five-star feedback from our clients.
+> Singers and Ryton Cricket Club, with excellent feedback from our clients.
 > See our work at lilypaw.digital.
 
 ### Web hosting
