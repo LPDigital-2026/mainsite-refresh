@@ -39,6 +39,12 @@ ADS = {
     bullets=['Unlimited MySQL databases', '20GB SSD storage on UK hardware', '40 email addresses on your domain'],
     price='Our biggest web hosting plan, <strong>£9.99 a month</strong>.',
     terms='Terms and conditions apply.'),
+  'hosting-move': dict(
+    big='UK', unit='web<br>hosting.', small='Moving made easy',
+    h1='Fed up with your host?<br><em>We\'ll help you move.</em>',
+    bullets=['Tell us where your site lives now', "We'll help you bring it across", 'A local team that picks up the phone'],
+    price='Web hosting plans from <strong>£5.99 a month</strong>.',
+    terms='Terms and conditions apply. Price shown is for the Singapura plan.'),
 }
 # Format sizes. Story keeps clear of the top ~250px and bottom ~340px that the apps cover.
 FORMATS = {
