@@ -492,7 +492,7 @@ Rules:
 - Web Hosting (owner, from their own plans): Singapura £5.99 (6 sites, 10GB SSD, 10 MySQL databases,
   40GB bandwidth, 10 email addresses); Siamese £7.99 (9 sites, 15GB, 20 databases, 60GB, 25 email addresses);
   Maine Coon £9.99 (unlimited sites, 20GB, unlimited databases and bandwidth, 40 email addresses); per month.
-  "Order Now" goes to each plan's order page in the client area (my.lilypaw.digital/order?product=10, 11, 12;
+  "Order Now" goes to each plan's order page in the client area (my.lilypaw.digital/index.php?rp=/store/webhosting/singapura, /siamese, /maine-coon;
   set by `href` on each plan in `tools/make-service-pages.py`).
   Every plan: cPanel, Imunify360 (owner), LiteSpeed, CloudLinux, free SSL, daily offsite backups
   (JetBackup), Softaculous, PHP/Node.js/Python, free SSH, free migration (from the upstream
