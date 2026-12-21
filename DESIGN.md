@@ -451,6 +451,15 @@ Rules:
   panel tile, two to a row, an odd last tile spanning the row (the loose
   left-aligned two-column version was rejected). No hairline straight after
   spec rows (they end in one).
+- **Trusted by** (`.lpd-logos.lpd-logos-clients`): client logos (Tropical
+  Hosting, Ryton Singers, Ryton CC, Vantal) from `assets/images/clients/`,
+  `CLIENTS`/`clients()` in `tools/make-service-pages.py`. On Home (end of
+  About Us, which is a light section) and Our Work (under the intro). Client
+  logos are greyscale, not silhouettes (a white silhouette flattens the
+  crest). Logos follow the surface through `--logo-mono` (technology strip)
+  and `--logo-tint` (clients), set with the light-surface colours: light on
+  dark sections, dark on light ones. Compact marks are capped (crest 46px),
+  the Singers clef-and-wordmark taller (62px) so its words read.
 - **Never put url() inside a CSS custom property** (`--icon: url(...)`). Safari
   resolves a relative url() in a custom property against the page's address,
   not the stylesheet's, so every icon set that way vanished in Safari while

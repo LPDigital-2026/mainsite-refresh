@@ -59,6 +59,7 @@ return array(
 		'2755e12322b6521f94ca5459446b1e9b',
 		'a7f26c49a655c8778847f500f7321bb2',
 		'dfdd508b04a8afeaa9bc007b337d94ca',
+		'98e84a1551bf7d19f0d63e0a1213cf33',
 	),
 	'web-design' => array(
 		'fff208ce0e9c40ec9af10c173781afc8',
@@ -94,6 +95,7 @@ return array(
 		'd487271ef37621e00a3dbd01ff00c930',
 		'c8537930e5d262b319a31cc002f58514',
 		'b4a9959948b5c5c84226860e3a2f9e10',
+		'48b4226ad735ba4f1366f07af2178a23',
 	),
 	'contact-us' => array(
 		'427a7c710f909b51e23dc91e7b0be5ac',

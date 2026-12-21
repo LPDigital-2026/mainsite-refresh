@@ -112,9 +112,21 @@ LOGOS = [('dell-emc', 'Dell EMC'), ('hpe', 'Hewlett Packard Enterprise'), ('cpan
          ('cloudlinux', 'CloudLinux OS'), ('litespeed', 'LiteSpeed')]
 
 
-def logos():
-    imgs = '\n'.join(f'<!-- wp:image {{"sizeSlug":"full","linkDestination":"none","className":"lpd-logo lpd-logo-{f}"}} -->\n<figure class="wp-block-image size-full lpd-logo lpd-logo-{f}"><img src="{{{{theme_uri}}}}/assets/images/logos/{f}.png" alt="{a}"/></figure>\n<!-- /wp:image -->' for f, a in LOGOS)
-    return group('lpd-logos', p('The technology behind our hosting', 'lpd-logos-title') + '\n' + group('lpd-logos-row', imgs))
+# "Trusted by": client logos, shown in their own colours softened to grey (a
+# white silhouette would flatten the Ryton CC crest). Home (end of About Us)
+# and Our Work (under the intro).
+CLIENTS = [('tropical-hosting', 'Tropical Hosting'), ('ryton-singers', 'Ryton Singers'),
+           ('ryton-cc', 'Ryton Cricket Club'), ('vantal', 'Vantal')]
+
+
+def logos(title='The technology behind our hosting', items=None, folder='logos', cls='lpd-logos'):
+    items = LOGOS if items is None else items
+    imgs = '\n'.join(f'<!-- wp:image {{"sizeSlug":"full","linkDestination":"none","className":"lpd-logo lpd-logo-{f}"}} -->\n<figure class="wp-block-image size-full lpd-logo lpd-logo-{f}"><img src="{{{{theme_uri}}}}/assets/images/{folder}/{f}.png" alt="{a}"/></figure>\n<!-- /wp:image -->' for f, a in items)
+    return group(cls, p(title, 'lpd-logos-title') + '\n' + group('lpd-logos-row', imgs))
+
+
+def clients():
+    return logos('Trusted by', CLIENTS, 'clients', 'lpd-logos lpd-logos-clients')
 
 
 def p(text, cls=None):

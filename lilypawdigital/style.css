@@ -4,7 +4,7 @@ Theme URI: https://lilypawdigital.xyz
 Author: Lily Paw Digital
 Author URI: https://lilypawdigital.xyz
 Description: Theme for Lily Paw Digital - North East web design, hosting and colocation. Navy and paper, set large, with the paw pink used sparingly.
-Version: 4.61
+Version: 4.62
 Requires at least: 6.0
 Tested up to: 6.6
 Requires PHP: 7.4
@@ -95,6 +95,8 @@ Text Domain: lilypawdigital
   --accent-text: var(--pink-ink);
   --field-bg: #fff;
   --field-border: rgba(29, 14, 56, 0.3);
+  --logo-mono: brightness(0);
+  --logo-tint: grayscale(1) invert(1) brightness(0.55);
   background: var(--bg);
   color: var(--fg);
 }
@@ -581,7 +583,7 @@ button[type="submit"], input[type="submit"] { background: var(--pink); border-co
 .lpd-bands .lpd-logos p.lpd-logos-title, .lpd-logos p.lpd-logos-title { margin: 0 0 var(--pad); color: var(--fg-dim); font-size: 0.95rem; }
 .lpd-logos-row { display: flex; align-items: center; justify-content: space-between; gap: var(--pad); }
 .lpd-logos-row figure.lpd-logo { margin: 0; flex: none; }
-.lpd-logos-row .lpd-logo img { display: block; width: auto; max-width: none; height: var(--logo-h, 30px); filter: brightness(0) invert(1); opacity: 0.7; }
+.lpd-logos-row .lpd-logo img { display: block; width: auto; max-width: none; height: var(--logo-h, 30px); filter: var(--logo-mono, brightness(0) invert(1)); opacity: 0.7; }
 /* After the spec rows, whose last rule is already there: no second line. */
 .lpd-spec + .lpd-logos { border-top: 0; padding-top: 0; }
 .lpd-logo-dell-emc { --logo-h: 27px; }
@@ -589,6 +591,17 @@ button[type="submit"], input[type="submit"] { background: var(--pink); border-co
 .lpd-logo-cpanel { --logo-h: 29px; }
 .lpd-logo-cloudlinux { --logo-h: 31px; }
 .lpd-logo-litespeed { --logo-h: 32px; }
+/* "Trusted by": client logos keep their shapes and detail, softened to
+   grey rather than turned into white silhouettes. Compact marks (a crest, a
+   clef) are capped below their equal-area height so they do not tower over
+   the wordmarks. */
+/* Logos follow the surface: light on dark sections, dark on light ones
+   (--logo-mono and --logo-tint are set with the light-surface colours). */
+.lpd-logos-clients .lpd-logos-row .lpd-logo img { filter: var(--logo-tint, grayscale(1) brightness(1.15)); opacity: 0.75; }
+.lpd-logo-tropical-hosting { --logo-h: 30px; }
+.lpd-logo-vantal { --logo-h: 30px; }
+.lpd-logo-ryton-singers { --logo-h: 62px; }
+.lpd-logo-ryton-cc { --logo-h: 46px; }
 /* Phones: a logo wall. Each logo centred in an equal tile on the panel
    colour, two to a row; an odd last logo spans the row so nothing is left
    hanging. */
