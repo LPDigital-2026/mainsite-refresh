@@ -58,6 +58,7 @@ return array(
 		'ab5b0ab6fa312f1b5a5766ef332978f6',
 		'2755e12322b6521f94ca5459446b1e9b',
 		'a7f26c49a655c8778847f500f7321bb2',
+		'dfdd508b04a8afeaa9bc007b337d94ca',
 	),
 	'web-design' => array(
 		'fff208ce0e9c40ec9af10c173781afc8',

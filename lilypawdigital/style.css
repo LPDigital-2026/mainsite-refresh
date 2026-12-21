@@ -4,7 +4,7 @@ Theme URI: https://lilypawdigital.xyz
 Author: Lily Paw Digital
 Author URI: https://lilypawdigital.xyz
 Description: Theme for Lily Paw Digital - North East web design, hosting and colocation. Navy and paper, set large, with the paw pink used sparingly.
-Version: 4.60
+Version: 4.61
 Requires at least: 6.0
 Tested up to: 6.6
 Requires PHP: 7.4
@@ -589,9 +589,14 @@ button[type="submit"], input[type="submit"] { background: var(--pink); border-co
 .lpd-logo-cpanel { --logo-h: 29px; }
 .lpd-logo-cloudlinux { --logo-h: 31px; }
 .lpd-logo-litespeed { --logo-h: 32px; }
+/* Phones: a logo wall. Each logo centred in an equal tile on the panel
+   colour, two to a row; an odd last logo spans the row so nothing is left
+   hanging. */
 @media (max-width: 760px) {
-  .lpd-logos-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); justify-items: start; gap: var(--pad) var(--gap); }
-  .lpd-logos-row .lpd-logo img { height: calc(var(--logo-h, 30px) * 0.74); }
+  .lpd-logos-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
+  .lpd-logos-row figure.lpd-logo { display: flex; align-items: center; justify-content: center; min-height: 76px; padding: var(--gap); background: var(--panel); border-radius: var(--radius-sm); }
+  .lpd-logos-row figure.lpd-logo:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .lpd-logos-row .lpd-logo img { height: calc(var(--logo-h, 30px) * 0.7); max-width: 100%; object-fit: contain; }
 }
 
 /* Discord page: Discord's live widget, full column width on phones. */

@@ -447,7 +447,10 @@ Rules:
   (space-between) under a hairline, every logo is the same soft white, and each
   has its own height (`--logo-h` on `.lpd-logo-<name>`) worked out so they
   cover about the same area: height = sqrt(4000 / width-to-height ratio).
-  Two columns on phones. No hairline straight after spec rows (they end in one).
+  On phones (760px and under) a logo wall: each logo centred in an equal
+  panel tile, two to a row, an odd last tile spanning the row (the loose
+  left-aligned two-column version was rejected). No hairline straight after
+  spec rows (they end in one).
 - **Never put url() inside a CSS custom property** (`--icon: url(...)`). Safari
   resolves a relative url() in a custom property against the page's address,
   not the stylesheet's, so every icon set that way vanished in Safari while
