@@ -1,21 +1,11 @@
-# 🐾 Thank you, from all of us at Lily Paw Digital
+Hey everyone 👋
 
-On **25 April 2026**, Lily Paw Digital opened its doors with one simple goal: to make great technology accessible to small businesses and individuals who just want things done properly.
+Just wanted to say a proper thank you.
 
-Looking back at where we started, we honestly can't believe how far we've come. 💜
+Lily Paw Digital started on 25 April this year. Back then it was just websites, and a business named after our cat. Eight months on, we've got servers racked in Newcastle, actual hosting plans (yes, they're named after cats too), and over 25 domains with us now. Bit mad really.
 
-## 📅 Our journey so far
-- 🌐 **Web design & hosting**: where it all began, building websites from scratch and hosting them on real UK hardware
-- 🖥️ **Colocation**: racking servers in our secure data centre in Newcastle
-- 🐱 **Web hosting plans**: Singapura, Siamese and Maine Coon (named after cats, of course)
-- 📧 **Business email, domains and security**: looking after the bits behind the scenes, too
-- 🔗 **25+ domains** now trust us to look after them
+None of that happens without you lot. Whether you've had a site built, moved your hosting over, put a server in with us, or you just hang around in here, thank you. It genuinely means a lot.
 
-## 💜 To everyone using our services
-Thank you. Whether you've got a website with us, a server in our racks, or you've just dropped by to say hi, you're the reason we get to do what we love. Every project gets our full attention, and that won't ever change.
+More coming in the new year. In the meantime, if anything needs sorting, just give us a shout.
 
-We're still the same small North East team you can actually talk to, and we've got plenty more on the way. 👀
-
-Here's to everything that comes next. 🐾
-
--# Questions, ideas or just want a chat? Drop us a message any time.
+Have a lovely Christmas 🐾
