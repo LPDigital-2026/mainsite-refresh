@@ -105,6 +105,18 @@ WHY = [
 ]
 
 
+# The logo strip ("The technology behind our hosting"): white logos, so it only
+# goes on dark sections. Never on Colocation (the owner asked for no named
+# providers there). Shared by Web Hosting (below) and Home (inserted once).
+LOGOS = [('dell-emc', 'Dell EMC'), ('hpe', 'Hewlett Packard Enterprise'), ('cpanel', 'cPanel'),
+         ('cloudlinux', 'CloudLinux OS'), ('litespeed', 'LiteSpeed')]
+
+
+def logos():
+    imgs = '\n'.join(f'<!-- wp:image {{"sizeSlug":"full","linkDestination":"none","className":"lpd-logo"}} -->\n<figure class="wp-block-image size-full lpd-logo"><img src="{{{{theme_uri}}}}/assets/images/logos/{f}.png" alt="{a}"/></figure>\n<!-- /wp:image -->' for f, a in LOGOS)
+    return group('lpd-logos', p('The technology behind our hosting', 'lpd-logos-title') + '\n' + group('lpd-logos-row', imgs))
+
+
 def p(text, cls=None):
     if cls:
         return f'<!-- wp:paragraph {{"className":"{cls}"}} --><p class="{cls}">{text}</p><!-- /wp:paragraph -->'
@@ -178,7 +190,7 @@ def page(s):
             lis = '\n'.join(f'<!-- wp:list-item --><li>{i}</li><!-- /wp:list-item -->' for i in items)
             return group('lpd-spec-row', h(3, title) + '\n<!-- wp:list -->\n<ul class="wp-block-list">\n' + lis + '\n</ul>\n<!-- /wp:list -->')
         sections.append(band('lpd-band', '\n' + group('lpd-section-heading lpd-left', h(2, s['spec_title']) + '\n' + p(s['spec_intro'])) + '\n\n'
-                             + columns('lpd-figures', figs) + '\n\n' + group('lpd-spec', '\n'.join(row(t, i) for t, i in s['spec_rows'])) + '\n'))
+                             + columns('lpd-figures', figs) + '\n\n' + group('lpd-spec', '\n'.join(row(t, i) for t, i in s['spec_rows'])) + '\n\n' + logos() + '\n'))
     sections.append(why)
     if s.get('faq'):
         items = '\n\n'.join(group('lpd-faq-item', h(3, q) + '\n' + p(a)) for q, a in s['faq'])

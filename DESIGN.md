@@ -436,6 +436,14 @@ Rules:
   live there). Never paste the widget iframe into page content: WordPress can
   strip iframes on save. The widget only shows if it is switched on in Discord
   (Server Settings > Widget). The footer's Discord link goes to this page.
+- **Logo strip** (`.lpd-logos`): "The technology behind our hosting" with
+  white logos (Dell EMC, HPE, cPanel, CloudLinux OS, LiteSpeed) from
+  `assets/images/logos/`, defined once as `LOGOS`/`logos()` in
+  `tools/make-service-pages.py`. On Web Hosting (end of The Specification) and
+  Home (end of What We Do). Dark sections only, never Colocation. Worded as the
+  technology used, not "partners", unless the owner confirms an official
+  partnership. One height (30px, 22px on phones); two-line logos (HPE) a
+  little taller so they read the same size.
 - **Never put url() inside a CSS custom property** (`--icon: url(...)`). Safari
   resolves a relative url() in a custom property against the page's address,
   not the stylesheet's, so every icon set that way vanished in Safari while
