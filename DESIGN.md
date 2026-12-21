@@ -437,13 +437,17 @@ Rules:
   strip iframes on save. The widget only shows if it is switched on in Discord
   (Server Settings > Widget). The footer's Discord link goes to this page.
 - **Logo strip** (`.lpd-logos`): "The technology behind our hosting" with
-  white logos (Dell EMC, HPE, cPanel, CloudLinux OS, LiteSpeed) from
+  logos for Dell EMC, HPE, cPanel, CloudLinux OS and LiteSpeed from
   `assets/images/logos/`, defined once as `LOGOS`/`logos()` in
   `tools/make-service-pages.py`. On Web Hosting (end of The Specification) and
   Home (end of What We Do). Dark sections only, never Colocation. Worded as the
   technology used, not "partners", unless the owner confirms an official
-  partnership. One height (30px, 22px on phones); two-line logos (HPE) a
-  little taller so they read the same size.
+  partnership. The first look (logos bunched left, all the same height, mixed
+  colours) was rejected: the row spreads across the full width
+  (space-between) under a hairline, every logo is the same soft white, and each
+  has its own height (`--logo-h` on `.lpd-logo-<name>`) worked out so they
+  cover about the same area: height = sqrt(4000 / width-to-height ratio).
+  Two columns on phones. No hairline straight after spec rows (they end in one).
 - **Never put url() inside a CSS custom property** (`--icon: url(...)`). Safari
   resolves a relative url() in a custom property against the page's address,
   not the stylesheet's, so every icon set that way vanished in Safari while

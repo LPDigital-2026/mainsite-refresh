@@ -4,7 +4,7 @@ Theme URI: https://lilypawdigital.xyz
 Author: Lily Paw Digital
 Author URI: https://lilypawdigital.xyz
 Description: Theme for Lily Paw Digital - North East web design, hosting and colocation. Navy and paper, set large, with the paw pink used sparingly.
-Version: 4.59
+Version: 4.60
 Requires at least: 6.0
 Tested up to: 6.6
 Requires PHP: 7.4
@@ -573,19 +573,25 @@ button[type="submit"], input[type="submit"] { background: var(--pink); border-co
    CSS variable: Safari reads a relative url() inside a custom property from
    the page's address, not the stylesheet's, so the icons vanished there. */
 
-/* Logo strip ("The technology behind our hosting"): white logos on a dark
-   section, one row that wraps. Logos keep their own proportions at one height. */
-.lpd-logos { margin-top: var(--head); }
-.lpd-bands .lpd-logos p.lpd-logos-title, .lpd-logos p.lpd-logos-title { margin: 0 0 var(--pad); color: var(--fg-dim); font-size: 0.9rem; }
-.lpd-logos-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--pad) var(--head); }
+/* Logo strip ("The technology behind our hosting"): one row spread across
+   the content width under a hairline, all logos the same soft white, each
+   sized to cover about the same area (wide logos shorter, compact ones
+   taller) so none dominates. Two columns on phones. */
+.lpd-logos { margin-top: var(--head); padding-top: var(--pad); border-top: 1px solid var(--rule); }
+.lpd-bands .lpd-logos p.lpd-logos-title, .lpd-logos p.lpd-logos-title { margin: 0 0 var(--pad); color: var(--fg-dim); font-size: 0.95rem; }
+.lpd-logos-row { display: flex; align-items: center; justify-content: space-between; gap: var(--pad); }
 .lpd-logos-row figure.lpd-logo { margin: 0; flex: none; }
-.lpd-logos-row .lpd-logo img { display: block; width: auto; max-width: none; height: 30px; opacity: 0.82; }
-/* Two-line logos read small at the shared height, so they get a little more. */
-.lpd-logos-row .lpd-logo img[src*="/logos/hpe"] { height: 40px; }
-@media (max-width: 640px) {
-  .lpd-logos-row { gap: var(--pad) var(--pad); }
-  .lpd-logos-row .lpd-logo img { height: 22px; }
-  .lpd-logos-row .lpd-logo img[src*="/logos/hpe"] { height: 30px; }
+.lpd-logos-row .lpd-logo img { display: block; width: auto; max-width: none; height: var(--logo-h, 30px); filter: brightness(0) invert(1); opacity: 0.7; }
+/* After the spec rows, whose last rule is already there: no second line. */
+.lpd-spec + .lpd-logos { border-top: 0; padding-top: 0; }
+.lpd-logo-dell-emc { --logo-h: 27px; }
+.lpd-logo-hpe { --logo-h: 41px; }
+.lpd-logo-cpanel { --logo-h: 29px; }
+.lpd-logo-cloudlinux { --logo-h: 31px; }
+.lpd-logo-litespeed { --logo-h: 32px; }
+@media (max-width: 760px) {
+  .lpd-logos-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); justify-items: start; gap: var(--pad) var(--gap); }
+  .lpd-logos-row .lpd-logo img { height: calc(var(--logo-h, 30px) * 0.74); }
 }
 
 /* Discord page: Discord's live widget, full column width on phones. */

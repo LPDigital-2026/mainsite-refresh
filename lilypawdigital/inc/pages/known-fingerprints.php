@@ -56,6 +56,8 @@ return array(
 		'347055fac0e43fa926266ee190660c57',
 		'01e9df939e377749d07699028f5cd03a',
 		'ab5b0ab6fa312f1b5a5766ef332978f6',
+		'2755e12322b6521f94ca5459446b1e9b',
+		'a7f26c49a655c8778847f500f7321bb2',
 	),
 	'web-design' => array(
 		'fff208ce0e9c40ec9af10c173781afc8',
@@ -137,6 +139,7 @@ return array(
 		'1f87c26cd2635bc974062a18c6c2c9de',
 		'4271a8616d19cc12e35ff75cd9683da5',
 		'995e53356ce55400c9e92acc253a87c2',
+		'b785b898b7403f4932dde3a8d17d5b14',
 	),
 	'areas-we-cover' => array(
 		'9af4c96a5022e6f9e659d9f80e86a68e',
