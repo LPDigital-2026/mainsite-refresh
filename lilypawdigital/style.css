@@ -4,7 +4,7 @@ Theme URI: https://lilypawdigital.xyz
 Author: Lily Paw Digital
 Author URI: https://lilypawdigital.xyz
 Description: Theme for Lily Paw Digital - North East web design, hosting and colocation. Navy and paper, set large, with the paw pink used sparingly.
-Version: 4.57
+Version: 4.58
 Requires at least: 6.0
 Tested up to: 6.6
 Requires PHP: 7.4
@@ -554,21 +554,31 @@ button[type="submit"], input[type="submit"] { background: var(--pink); border-co
   height: 34px;
   margin: 0 0 clamp(24px, 3vw, 40px);
   background: var(--paw);
-  -webkit-mask: var(--icon, url('assets/icons/paw.svg')) left center / contain no-repeat;
-  mask: var(--icon, url('assets/icons/paw.svg')) left center / contain no-repeat;
+  -webkit-mask-image: url('assets/icons/paw.svg');
+  mask-image: url('assets/icons/paw.svg');
+  -webkit-mask-position: left center;
+  mask-position: left center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
 }
-.lpd-service-maintenance { --icon: url('assets/icons/we-build-it.svg'); }
-.lpd-service-m365 { --icon: url('assets/icons/usecase-cloud.svg'); }
-.lpd-service-pbx { --icon: url('assets/icons/phone.svg'); }
-.lpd-service-hosting { --icon: url('assets/icons/capacity.svg'); }
-.lpd-service-areas { --icon: url('assets/icons/location.svg'); }
+.lpd-service-maintenance::before { -webkit-mask-image: url('assets/icons/we-build-it.svg'); mask-image: url('assets/icons/we-build-it.svg'); }
+.lpd-service-m365::before { -webkit-mask-image: url('assets/icons/usecase-cloud.svg'); mask-image: url('assets/icons/usecase-cloud.svg'); }
+.lpd-service-pbx::before { -webkit-mask-image: url('assets/icons/phone.svg'); mask-image: url('assets/icons/phone.svg'); }
+.lpd-service-hosting::before { -webkit-mask-image: url('assets/icons/capacity.svg'); mask-image: url('assets/icons/capacity.svg'); }
+.lpd-service-areas::before { -webkit-mask-image: url('assets/icons/location.svg'); mask-image: url('assets/icons/location.svg'); }
+
+/* Icons are set with mask-image directly on each ::before, never through a
+   CSS variable: Safari reads a relative url() inside a custom property from
+   the page's address, not the stylesheet's, so the icons vanished there. */
 
 /* Discord page: Discord's live widget, full column width on phones. */
 .lpd-discord-caption { margin: 0 0 var(--gap) !important; color: var(--fg-dim); }
 .lpd-discord-widget iframe { display: block; width: 100%; max-width: 100%; height: 500px; border: 0; border-radius: var(--radius); background: var(--panel); }
-.lpd-service-security { --icon: url('assets/icons/security.svg'); }
-.lpd-service-email { --icon: url('assets/icons/email.svg'); }
-.lpd-service-dns { --icon: url('assets/icons/usecase-web.svg'); }
+.lpd-service-security::before { -webkit-mask-image: url('assets/icons/security.svg'); mask-image: url('assets/icons/security.svg'); }
+.lpd-service-email::before { -webkit-mask-image: url('assets/icons/email.svg'); mask-image: url('assets/icons/email.svg'); }
+.lpd-service-dns::before { -webkit-mask-image: url('assets/icons/usecase-web.svg'); mask-image: url('assets/icons/usecase-web.svg'); }
 .lpd-service-tile :is(h2, h3) { font-size: clamp(1.3rem, 2vw, 1.6rem); letter-spacing: -0.04em; line-height: 1.1; margin: 0 0 6px; }
 .lpd-service-tile p { color: var(--fg-dim); margin: 0 0 20px; }
 .lpd-service-tile p.lpd-service-sub { margin-bottom: 18px; }
@@ -629,27 +639,33 @@ button[type="submit"], input[type="submit"] { background: var(--pink); border-co
   height: 34px;
   margin: 0 0 clamp(28px, 4vw, 56px);
   background: var(--paw);
-  -webkit-mask: var(--icon) left center / contain no-repeat;
-  mask: var(--icon) left center / contain no-repeat;
+  -webkit-mask-image: url('assets/icons/paw.svg');
+  mask-image: url('assets/icons/paw.svg');
+  -webkit-mask-position: left center;
+  mask-position: left center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
 }
-.lpd-features .wp-block-column:nth-child(1) .lpd-card { --icon: url('assets/icons/responsive-design.svg'); }
-.lpd-features .wp-block-column:nth-child(2) .lpd-card { --icon: url('assets/icons/fast-hosting.svg'); }
-.lpd-features .wp-block-column:nth-child(3) .lpd-card { --icon: url('assets/icons/we-build-it.svg'); }
-.lpd-features .wp-block-column:nth-child(4) .lpd-card { --icon: url('assets/icons/ongoing-support.svg'); }
-.lpd-why-pricing { --icon: url('assets/icons/fair-pricing.svg'); }
-.lpd-why-care { --icon: url('assets/icons/we-care.svg'); }
-.lpd-why-secure { --icon: url('assets/icons/secured.svg'); }
-.lpd-why-ddos { --icon: url('assets/icons/ddos-protected.svg'); }
-.lpd-why-location { --icon: url('assets/icons/location.svg'); }
-.lpd-why-security { --icon: url('assets/icons/security.svg'); }
-.lpd-why-access { --icon: url('assets/icons/access.svg'); }
-.lpd-why-onsite { --icon: url('assets/icons/capacity.svg'); }
-.lpd-why-power { --icon: url('assets/icons/power.svg'); }
-.lpd-why-connectivity { --icon: url('assets/icons/connectivity.svg'); }
-.lpd-why-web { --icon: url('assets/icons/usecase-web.svg'); }
-.lpd-why-cloud { --icon: url('assets/icons/usecase-cloud.svg'); }
-.lpd-why-backup { --icon: url('assets/icons/usecase-backup.svg'); }
-.lpd-why-games { --icon: url('assets/icons/usecase-games.svg'); }
+.lpd-features .wp-block-column:nth-child(1) .lpd-card::before { -webkit-mask-image: url('assets/icons/responsive-design.svg'); mask-image: url('assets/icons/responsive-design.svg'); }
+.lpd-features .wp-block-column:nth-child(2) .lpd-card::before { -webkit-mask-image: url('assets/icons/fast-hosting.svg'); mask-image: url('assets/icons/fast-hosting.svg'); }
+.lpd-features .wp-block-column:nth-child(3) .lpd-card::before { -webkit-mask-image: url('assets/icons/we-build-it.svg'); mask-image: url('assets/icons/we-build-it.svg'); }
+.lpd-features .wp-block-column:nth-child(4) .lpd-card::before { -webkit-mask-image: url('assets/icons/ongoing-support.svg'); mask-image: url('assets/icons/ongoing-support.svg'); }
+.lpd-why-pricing::before { -webkit-mask-image: url('assets/icons/fair-pricing.svg'); mask-image: url('assets/icons/fair-pricing.svg'); }
+.lpd-why-care::before { -webkit-mask-image: url('assets/icons/we-care.svg'); mask-image: url('assets/icons/we-care.svg'); }
+.lpd-why-secure::before { -webkit-mask-image: url('assets/icons/secured.svg'); mask-image: url('assets/icons/secured.svg'); }
+.lpd-why-ddos::before { -webkit-mask-image: url('assets/icons/ddos-protected.svg'); mask-image: url('assets/icons/ddos-protected.svg'); }
+.lpd-why-location::before { -webkit-mask-image: url('assets/icons/location.svg'); mask-image: url('assets/icons/location.svg'); }
+.lpd-why-security::before { -webkit-mask-image: url('assets/icons/security.svg'); mask-image: url('assets/icons/security.svg'); }
+.lpd-why-access::before { -webkit-mask-image: url('assets/icons/access.svg'); mask-image: url('assets/icons/access.svg'); }
+.lpd-why-onsite::before { -webkit-mask-image: url('assets/icons/capacity.svg'); mask-image: url('assets/icons/capacity.svg'); }
+.lpd-why-power::before { -webkit-mask-image: url('assets/icons/power.svg'); mask-image: url('assets/icons/power.svg'); }
+.lpd-why-connectivity::before { -webkit-mask-image: url('assets/icons/connectivity.svg'); mask-image: url('assets/icons/connectivity.svg'); }
+.lpd-why-web::before { -webkit-mask-image: url('assets/icons/usecase-web.svg'); mask-image: url('assets/icons/usecase-web.svg'); }
+.lpd-why-cloud::before { -webkit-mask-image: url('assets/icons/usecase-cloud.svg'); mask-image: url('assets/icons/usecase-cloud.svg'); }
+.lpd-why-backup::before { -webkit-mask-image: url('assets/icons/usecase-backup.svg'); mask-image: url('assets/icons/usecase-backup.svg'); }
+.lpd-why-games::before { -webkit-mask-image: url('assets/icons/usecase-games.svg'); mask-image: url('assets/icons/usecase-games.svg'); }
 @media (max-width: 1000px) { .lpd-features .wp-block-columns { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) {
   .lpd-features .wp-block-columns, .lpd-why-different .wp-block-columns { grid-template-columns: minmax(0, 1fr); }
@@ -882,6 +898,7 @@ p.lpd-plan-helper-price { margin: -8px 0 14px; color: var(--fg-dim); }
   letter-spacing: -0.03em;
   line-height: 1.3;
   cursor: pointer;
+  -webkit-user-select: none;
   user-select: none;
   transition: color 0.15s ease;
 }
@@ -1655,6 +1672,7 @@ body:has(.lpd-bands > .lpd-process:first-child) .page-hero .container::after { d
     background: var(--night);
     padding: calc(var(--bar) + 24px) var(--gutter) max(32px, env(safe-area-inset-bottom));
     overflow-y: auto;
+    overscroll-behavior: contain; /* a swipe on the menu never scrolls the page behind it */
   }
   .main-navigation.is-open { animation: lpd-menu-in 0.45s var(--ease-drawer) both; }
   .main-navigation.is-closing { animation: lpd-menu-out 0.3s var(--ease-drawer) both; }
@@ -1674,7 +1692,7 @@ body:has(.lpd-bands > .lpd-process:first-child) .page-hero .container::after { d
   .main-navigation.is-open .current-menu-item > a { color: var(--pink-hi); }
   .main-navigation .lpd-client-login { margin-top: 28px; min-height: 52px; width: 100%; font-size: 1rem; background: var(--pink); border-color: var(--pink); color: var(--night); }
   .main-navigation.is-open .lpd-client-login { animation: lpd-rise 0.5s var(--ease-out) 0.4s both; }
-  body.lpd-menu-open { overflow: hidden; }
+  html.lpd-menu-open, body.lpd-menu-open { overflow: hidden; }
 
   @keyframes lpd-menu-in { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
   @keyframes lpd-menu-out { from { clip-path: inset(0 0 0 0); } to { clip-path: inset(0 0 100% 0); } }

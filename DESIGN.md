@@ -436,6 +436,16 @@ Rules:
   live there). Never paste the widget iframe into page content: WordPress can
   strip iframes on save. The widget only shows if it is switched on in Discord
   (Server Settings > Widget). The footer's Discord link goes to this page.
+- **Never put url() inside a CSS custom property** (`--icon: url(...)`). Safari
+  resolves a relative url() in a custom property against the page's address,
+  not the stylesheet's, so every icon set that way vanished in Safari while
+  Chrome looked fine. Set `mask-image: url(...)` (with `-webkit-mask-image`)
+  directly on the element's `::before`, and write mask settings as longhands
+  with both prefixes. Safari also still needs `-webkit-user-select`.
+- **Mobile menu.** The page scrolls on `<html>` (it has overflow-x: hidden),
+  so the open menu locks `html.lpd-menu-open` as well as the body, and the
+  menu has `overscroll-behavior: contain`. Widening past 1100px closes it
+  (`navigation.js`, a matchMedia listener).
 - **Fingerprints never shrink.** `tools/update-page-fingerprints.py` starts from
   the existing `known-fingerprints.php` and only adds, because a shallow clone
   does not have the whole history; dropping an old fingerprint would stop the
