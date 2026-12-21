@@ -116,8 +116,8 @@ LOGOS = [('dell-emc', 'Dell EMC'), ('hpe', 'Hewlett Packard Enterprise'), ('cpan
 # "Trusted by": client logos, shown in their own colours softened to grey (a
 # white silhouette would flatten the Ryton CC crest). Home (end of About Us)
 # and Our Work (under the intro).
-CLIENTS = [('tropical-hosting', 'Tropical Hosting'), ('ryton-singers', 'Ryton Singers'),
-           ('ryton-cc', 'Ryton Cricket Club'), ('vantal', 'Vantal')]
+CLIENTS = [('tropical-hosting', 'Tropical Hosting'), ('vantal', 'Vantal'),
+           ('ryton-singers', 'Ryton Singers'), ('ryton-cc', 'Ryton Cricket Club')]
 
 
 def logos(title='The technology behind our hosting', items=None, folder='logos', cls='lpd-logos'):
