@@ -88,6 +88,7 @@ return array(
 		'6dbc8166415d6e9fcc96f1b0be0af905',
 		'2201ba64c79926148e0b23efa77cd0b9',
 		'd487271ef37621e00a3dbd01ff00c930',
+		'c8537930e5d262b319a31cc002f58514',
 	),
 	'contact-us' => array(
 		'427a7c710f909b51e23dc91e7b0be5ac',
