@@ -4,7 +4,7 @@ Theme URI: https://lilypawdigital.xyz
 Author: Lily Paw Digital
 Author URI: https://lilypawdigital.xyz
 Description: Theme for Lily Paw Digital - North East web design, hosting and colocation. Navy and paper, set large, with the paw pink used sparingly.
-Version: 4.62
+Version: 4.63
 Requires at least: 6.0
 Tested up to: 6.6
 Requires PHP: 7.4
@@ -584,8 +584,6 @@ button[type="submit"], input[type="submit"] { background: var(--pink); border-co
 .lpd-logos-row { display: flex; align-items: center; justify-content: space-between; gap: var(--pad); }
 .lpd-logos-row figure.lpd-logo { margin: 0; flex: none; }
 .lpd-logos-row .lpd-logo img { display: block; width: auto; max-width: none; height: var(--logo-h, 30px); filter: var(--logo-mono, brightness(0) invert(1)); opacity: 0.7; }
-/* After the spec rows, whose last rule is already there: no second line. */
-.lpd-spec + .lpd-logos { border-top: 0; padding-top: 0; }
 .lpd-logo-dell-emc { --logo-h: 27px; }
 .lpd-logo-hpe { --logo-h: 41px; }
 .lpd-logo-cpanel { --logo-h: 29px; }
@@ -602,6 +600,16 @@ button[type="submit"], input[type="submit"] { background: var(--pink); border-co
 .lpd-logo-vantal { --logo-h: 30px; }
 .lpd-logo-ryton-singers { --logo-h: 62px; }
 .lpd-logo-ryton-cc { --logo-h: 46px; }
+/* Logo bar: a strip as its own slim band on the deep-night surface, directly
+   under a page's opening section (Home: under the hero). Caption on the left,
+   logos spread across the rest of the line; stacked on phones. */
+.lpd-logo-bar { --bg: var(--night-deep); --panel: var(--navy); background: var(--night-deep); color: var(--fg); }
+.lpd-logo-bar > .lpd-inner, .lpd-bands > .lpd-logo-bar:first-child > .lpd-inner { padding-top: var(--head); padding-bottom: var(--head); }
+.lpd-logo-bar .lpd-logos { margin: 0; padding: 0; border: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: var(--head); }
+.lpd-logo-bar .lpd-logos p.lpd-logos-title { margin: 0; white-space: nowrap; }
+@media (max-width: 760px) {
+  .lpd-logo-bar .lpd-logos { grid-template-columns: minmax(0, 1fr); row-gap: var(--pad); }
+}
 /* Phones: a logo wall. Each logo centred in an equal tile on the panel
    colour, two to a row; an odd last logo spans the row so nothing is left
    hanging. */
@@ -1271,10 +1279,10 @@ body:has(.lpd-bands > .lpd-process:first-child) .page-hero .container::after { d
 .lpd-band.lpd-cta-section { --bg: var(--night); background: var(--night); }
 .lpd-band-alt + .lpd-band.lpd-cta-section, .lpd-band.lpd-pricing + .lpd-band.lpd-cta-section { --bg: var(--light); background: var(--light); }
 /* same rhythm rule as the homepage, for bands */
-.lpd-band:not(.lpd-band-alt):not(.lpd-process):not(.lpd-pricing) + .lpd-band:not(.lpd-band-alt):not(.lpd-process):not(.lpd-pricing):not(.lpd-cta-section) > .lpd-inner,
+.lpd-band:not(.lpd-band-alt):not(.lpd-process):not(.lpd-pricing):not(.lpd-logo-bar) + .lpd-band:not(.lpd-band-alt):not(.lpd-process):not(.lpd-pricing):not(.lpd-cta-section):not(.lpd-logo-bar) > .lpd-inner,
 :is(.lpd-band-alt, .lpd-band.lpd-pricing) + :is(.lpd-band-alt, .lpd-band.lpd-pricing) > .lpd-inner,
 :is(.lpd-band-alt, .lpd-band.lpd-pricing) + .lpd-band.lpd-cta-section > .lpd-inner,
-.lpd-band:not(.lpd-band-alt):not(.lpd-process):not(.lpd-pricing) + .lpd-band.lpd-cta-section > .lpd-inner { padding-top: 0; }
+.lpd-band:not(.lpd-band-alt):not(.lpd-process):not(.lpd-pricing):not(.lpd-logo-bar) + .lpd-band.lpd-cta-section > .lpd-inner { padding-top: 0; }
 .lpd-bands > .lpd-band:first-child > .lpd-inner { padding-top: clamp(40px, 5vw, 72px); }
 
 .lpd-bands p.lpd-lead,

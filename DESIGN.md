@@ -436,30 +436,24 @@ Rules:
   live there). Never paste the widget iframe into page content: WordPress can
   strip iframes on save. The widget only shows if it is switched on in Discord
   (Server Settings > Widget). The footer's Discord link goes to this page.
-- **Logo strip** (`.lpd-logos`): "The technology behind our hosting" with
-  logos for Dell EMC, HPE, cPanel, CloudLinux OS and LiteSpeed from
-  `assets/images/logos/`, defined once as `LOGOS`/`logos()` in
-  `tools/make-service-pages.py`. On Web Hosting (end of The Specification) and
-  Home (end of What We Do). Dark sections only, never Colocation. Worded as the
-  technology used, not "partners", unless the owner confirms an official
-  partnership. The first look (logos bunched left, all the same height, mixed
-  colours) was rejected: the row spreads across the full width
-  (space-between) under a hairline, every logo is the same soft white, and each
-  has its own height (`--logo-h` on `.lpd-logo-<name>`) worked out so they
-  cover about the same area: height = sqrt(4000 / width-to-height ratio).
-  On phones (760px and under) a logo wall: each logo centred in an equal
-  panel tile, two to a row, an odd last tile spanning the row (the loose
-  left-aligned two-column version was rejected). No hairline straight after
-  spec rows (they end in one).
-- **Trusted by** (`.lpd-logos.lpd-logos-clients`): client logos (Tropical
-  Hosting, Ryton Singers, Ryton CC, Vantal) from `assets/images/clients/`,
-  `CLIENTS`/`clients()` in `tools/make-service-pages.py`. On Home (end of
-  About Us, which is a light section) and Our Work (under the intro). Client
-  logos are greyscale, not silhouettes (a white silhouette flattens the
-  crest). Logos follow the surface through `--logo-mono` (technology strip)
-  and `--logo-tint` (clients), set with the light-surface colours: light on
-  dark sections, dark on light ones. Compact marks are capped (crest 46px),
-  the Singers clef-and-wordmark taller (62px) so its words read.
+- **Logo bars.** Logo strips live in their own slim band, `.lpd-logo-bar`, on
+  the deep-night surface (`--night-deep`), directly under a page's opening
+  section: Home (under the hero) and Our Work (under the intro) show
+  "Trusted by" (`clients()`); Web Hosting (under the intro, `logo_bar=True`)
+  shows "The technology behind our hosting" (`logos()`). Built with
+  `logo_bar()` in `tools/make-service-pages.py`. Strips tucked onto the end of
+  other sections (services, About Us, the specification) looked random to the
+  owner and were removed. The bar is its own surface, so it is excluded from
+  the same-surface padding rules and its neighbours keep full spacing; inside
+  it pads by --head. Caption left, logos spread across the line; on phones
+  the caption stacks above a logo wall (equal panel tiles, two to a row, an
+  odd last tile spanning the row). Never on Colocation (no named providers).
+  Worded as the technology used, not "partners", unless the owner confirms
+  an official partnership. Logos: one soft colour, each sized to cover about
+  the same area (`--logo-h` on `.lpd-logo-<name>`, height = sqrt(4000 /
+  width-to-height ratio)), compact marks capped. Technology logos are white
+  silhouettes (`--logo-mono`); client logos greyscale (`--logo-tint`) so the
+  crest keeps its detail; both turn dark on light surfaces.
 - **Never put url() inside a CSS custom property** (`--icon: url(...)`). Safari
   resolves a relative url() in a custom property against the page's address,
   not the stylesheet's, so every icon set that way vanished in Safari while

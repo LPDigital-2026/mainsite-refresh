@@ -37,6 +37,7 @@ SERVICES = [
              ('PHP, Node.js, Python and More', 'Choose your PHP version from cPanel, and run Node.js, Python, Ruby and Perl too. Cron jobs and free SSH access are included for developers.'),
              ('Free Migration', 'Moving from another host? We move your websites, email and databases for you, free of charge.'),
          ],
+         logo_bar=True,
          spec_title='The Specification',
          spec_intro='The detail behind every plan, for anyone who wants to check it before they commit.',
          spec_figures=[('2', 'CPU cores on every plan'), ('2GB', 'RAM on every plan'), ('48+', 'CPU cores per server'), ('128GB', 'Minimum RAM per server')],
@@ -125,6 +126,12 @@ def logos(title='The technology behind our hosting', items=None, folder='logos',
     return group(cls, p(title, 'lpd-logos-title') + '\n' + group('lpd-logos-row', imgs))
 
 
+def logo_bar(content):
+    """A logo strip as its own slim band on the deep-night surface, directly
+    under a page's opening section."""
+    return group('lpd-band lpd-logo-bar', group('lpd-inner', '\n' + content + '\n'))
+
+
 def clients():
     return logos('Trusted by', CLIENTS, 'clients', 'lpd-logos lpd-logos-clients')
 
@@ -179,6 +186,8 @@ def page(s):
                + p('Tell us what you need and we will get back to you with clear advice and a clear price. No pressure, no jargon.')
                + '\n<!-- wp:buttons -->\n<div class="wp-block-buttons">\n' + button('lpd-btn-primary', '/contact-us/', 'Talk to Us') + '\n</div>\n<!-- /wp:buttons -->'))
     sections = [intro]
+    if s.get('logo_bar'):
+        sections.append(logo_bar(logos()))
     if s.get('plans'):
         cards = []
         for plan in s['plans']:
@@ -202,7 +211,7 @@ def page(s):
             lis = '\n'.join(f'<!-- wp:list-item --><li>{i}</li><!-- /wp:list-item -->' for i in items)
             return group('lpd-spec-row', h(3, title) + '\n<!-- wp:list -->\n<ul class="wp-block-list">\n' + lis + '\n</ul>\n<!-- /wp:list -->')
         sections.append(band('lpd-band', '\n' + group('lpd-section-heading lpd-left', h(2, s['spec_title']) + '\n' + p(s['spec_intro'])) + '\n\n'
-                             + columns('lpd-figures', figs) + '\n\n' + group('lpd-spec', '\n'.join(row(t, i) for t, i in s['spec_rows'])) + '\n\n' + logos() + '\n'))
+                             + columns('lpd-figures', figs) + '\n\n' + group('lpd-spec', '\n'.join(row(t, i) for t, i in s['spec_rows'])) + '\n'))
     sections.append(why)
     if s.get('faq'):
         items = '\n\n'.join(group('lpd-faq-item', h(3, q) + '\n' + p(a)) for q, a in s['faq'])

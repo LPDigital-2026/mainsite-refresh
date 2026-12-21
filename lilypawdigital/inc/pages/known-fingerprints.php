@@ -60,6 +60,8 @@ return array(
 		'a7f26c49a655c8778847f500f7321bb2',
 		'dfdd508b04a8afeaa9bc007b337d94ca',
 		'98e84a1551bf7d19f0d63e0a1213cf33',
+		'0c94ce9bc3fbcd1fdd474a09d86a1e4b',
+		'17d2676521f0e6cef4715d955e853a44',
 	),
 	'web-design' => array(
 		'fff208ce0e9c40ec9af10c173781afc8',
@@ -96,6 +98,7 @@ return array(
 		'c8537930e5d262b319a31cc002f58514',
 		'b4a9959948b5c5c84226860e3a2f9e10',
 		'48b4226ad735ba4f1366f07af2178a23',
+		'a9f40b92e4536cabb4979049bbfc9091',
 	),
 	'contact-us' => array(
 		'427a7c710f909b51e23dc91e7b0be5ac',
@@ -143,6 +146,7 @@ return array(
 		'4271a8616d19cc12e35ff75cd9683da5',
 		'995e53356ce55400c9e92acc253a87c2',
 		'b785b898b7403f4932dde3a8d17d5b14',
+		'3cf1b79906283c2754b7c8c5ecf35ad2',
 	),
 	'areas-we-cover' => array(
 		'9af4c96a5022e6f9e659d9f80e86a68e',
